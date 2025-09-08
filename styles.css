@@ -1,0 +1,19 @@
+*{box-sizing:border-box} body{font-family:system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"; margin:0; background:#0b1220; color:#e6eefc}
+.header{padding:20px; display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid #1e2a44}
+.title{font-size:20px; font-weight:700}
+.container{padding:20px; max-width:1100px; margin:0 auto}
+.row{display:grid; grid-template-columns:repeat(12, 1fr); gap:12px}
+.card{background:#111a2e; border:1px solid #192544; border-radius:16px; padding:16px; box-shadow:0 2px 10px rgba(0,0,0,.2)}
+.kpi{grid-column: span 6}
+.chart{grid-column: span 12}
+.table{grid-column: span 12; overflow:auto}
+.label{color:#9db3d9; font-size:12px; text-transform:uppercase; letter-spacing:.08em}
+.value{font-size:28px; font-weight:700; margin-top:6px}
+.select{background:#0e1730; border:1px solid #243a66; color:#e6eefc; border-radius:10px; padding:10px}
+.btn{background:#1a2b52; border:1px solid #2c4885; color:#e6eefc; padding:10px 14px; border-radius:10px; cursor:pointer}
+.btn:disabled{opacity:.5; cursor:not-allowed}
+.table table{width:100%; border-collapse:collapse}
+.table th,.table td{border-bottom:1px solid #1e2a44; padding:10px; text-align:left}
+.badge{display:inline-block; background:#2a3c6f; border:1px solid #3d58a6; border-radius:999px; padding:4px 10px; margin-right:6px; font-size:12px}
+.footer{color:#9db3d9; font-size:12px; padding:16px; text-align:center}
+.link{color:#9db3d9}
